@@ -1,0 +1,6 @@
+# Ovo djubre sto Clion i Cmake prave
+.idea/
+cmake-build-*/
+
+# za macOS
+.DS_Store

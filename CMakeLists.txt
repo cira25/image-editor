@@ -10,4 +10,5 @@ add_executable(editor
             src/Invert.cpp
             src/Brightness.cpp
             src/Rotate.cpp
+            src/Image.cpp
 )
