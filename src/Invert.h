@@ -4,4 +4,5 @@ class Invert : public Transformation{
 
 public:
     ~Invert() = default;
+    Invert() = default;
 };

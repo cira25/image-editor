@@ -1,8 +1,11 @@
-
+#include "Image.h"
  
 class Transformation {
 
 public:
-    virtual void invert() = 0;
+    virtual void apply(Image&) = 0;
+    virtual void undo(Image&) = 0;
+    virtual void redo(Image&) = 0;
+
     virtual ~Transformation() = default;
 };
